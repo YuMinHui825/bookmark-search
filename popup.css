@@ -493,6 +493,30 @@ mark {
   flex: 1;
 }
 
+/* 作者标签：低调放在页脚，点 GitHub 打开开源仓库 */
+.signature {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  color: var(--ink-4);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.signature:hover {
+  color: var(--ink-2);
+}
+
+.signature-link {
+  color: var(--ink-3);
+  font-weight: 600;
+}
+
+.signature:hover .signature-link {
+  color: var(--live);
+}
+
 .privacy {
   display: inline-flex;
   align-items: center;
