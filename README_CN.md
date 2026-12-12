@@ -137,3 +137,9 @@ bash tools/build.sh
 - `javascript:` 书签小工具无法通过 `chrome.tabs.create` 打开，建索引时会跳过。
 - 目录太深时，列表只显示最后三层（`… / 技术 / 前端 / 框架`），完整路径在鼠标悬停提示里。
 - 搜索历史最多 6 条，使用记录最多 800 条，超出后按最久未使用清理。
+
+## 许可证
+
+Copyright (C) 2026 shibu。
+
+本项目采用 **GNU General Public License v3.0** 授权，完整条款见 [LICENSE](LICENSE)。你可以按 GPL 的条款使用、修改和再分发；衍生作品必须继续使用同一许可证。

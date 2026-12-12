@@ -137,3 +137,9 @@ bash tools/build.sh
 - `javascript:` bookmarklets cannot be opened with `chrome.tabs.create`, so they are skipped during indexing.
 - Deep folders show only the last three levels (`… / Tech / Frontend / Frameworks`); the full path is in the tooltip.
 - Search history keeps 6 entries; usage stats keep 800, oldest-unused evicted first.
+
+## License
+
+Copyright (C) 2026 shibu.
+
+This project is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for the full text. You may use, modify and redistribute it under the terms of the GPL; derivative works must remain under the same license.
