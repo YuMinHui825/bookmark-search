@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>书签快搜 Bookmark Find</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="searchbar">
+      <div class="field">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5"></circle>
+          <line x1="15.4" y1="15.4" x2="20.5" y2="20.5"></line>
+        </svg>
+        <input
+          id="q"
+          class="input"
+          type="text"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="搜索书签 — 标题、文件夹或网址"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="true"
+          aria-controls="list"
+        />
+      </div>
+    </div>
+
+    <div id="history" class="history" hidden>
+      <span id="history-label" class="history-label">最近搜索</span>
+      <div id="history-chips" class="chips"></div>
+    </div>
+
+    <div id="meta" class="meta">
+      <span class="meta-label"><span id="meta-label"></span><span id="meta-label-en" class="meta-label-en"></span></span>
+      <span id="count" class="meta-count"></span>
+      <span class="spacer"></span>
+      <div id="lang" class="lang" role="group" aria-label="Language / 语言">
+        <button type="button" class="lang-btn" data-lang="zh">中</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+
+    <ul id="list" class="list" role="listbox" aria-label="书签结果"></ul>
+
+    <div id="empty" class="empty" hidden>
+      <svg class="empty-glyph" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="21" cy="21" r="13"></circle>
+        <line x1="30.5" y1="30.5" x2="41" y2="41"></line>
+      </svg>
+      <p id="empty-title" class="empty-title">没有找到匹配的书签</p>
+      <p id="empty-sub" class="empty-sub">换个更短的关键词，或用空格分隔多个词</p>
+    </div>
+
+    <div class="footer">
+      <span class="hint"><kbd>&uarr;</kbd><kbd>&darr;</kbd><span id="hint-select">选择</span></span>
+      <span class="hint"><kbd>&crarr;</kbd><span id="hint-open">打开</span></span>
+      <span class="hint"><kbd>esc</kbd><span id="hint-close">关闭</span></span>
+      <span class="spacer"></span>
+      <span class="privacy" id="privacy">本地处理</span>
+    </div>
+  </div>
+
+  <script src="search-core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

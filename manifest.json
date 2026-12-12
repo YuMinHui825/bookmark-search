@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "书签快搜 Bookmark Find",
+  "version": "1.0.0",
+  "description": "模糊搜索书签：标题、目录、网址，纯本地。Fuzzy bookmark search by title, folder or URL. 100% local.",
+  "permissions": ["bookmarks"],
+  "action": {
+    "default_title": "搜索书签 Search bookmarks",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "打开书签快搜"
+    }
+  },
+  "minimum_chrome_version": "111"
+}

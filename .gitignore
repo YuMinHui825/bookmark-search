@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# 打包产物
+dist/
+bookmark-search-dist/
+*.zip
+*.crx
+
+# 扩展签名私钥：绝不能入库
+*.pem
+
+# 本地临时文件
+*.log
